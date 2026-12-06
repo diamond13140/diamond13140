@@ -15,9 +15,9 @@
 ### 👨‍🎓 About Me
 
 - 🏛️ I am currently pursuing my **M.Tech in Electronics and Communication Engineering** at the prestigious **Indian Institute of Science (IISc), Bengaluru**.
-- 🌱 I’m currently exploring advanced concepts in **VLSI**.
+- 🌱 I’m currently exploring advanced concepts in **Analog VLSI**.
 - 🔭 I’m interested in playing with circuits and code to solve engineering problems.
-- 🎂 **Age:** 21 (Born April 28, 2003)
+- 🎂 **Age:** 23 (Born April 28, 2003)
 
 ### 🛠️ Tech Stack & Tools
 
